@@ -1,0 +1,29 @@
+<html>
+<body>
+    <div id="output"></div>
+    <script src="https://js.puter.com/v2/"></script>
+    <script>
+        async function streamResponses() {
+            const outputDiv = document.getElementById('output');
+            
+            try {
+                outputDiv.innerHTML += '<h2>Testing Puter.js...</h2>';
+                // Using a known valid model for Puter if 2.5 doesn't exist, but let's try their string first
+                // Actually, let's try a safe one like 'gemini-1.5-flash' or just default
+                const response = await puter.ai.chat(
+                    "Hello, are you working?", 
+                    {
+                        model: 'gemini-1.5-flash', // Correcting 2.5 to 1.5 just in case
+                        stream: false
+                    }
+                );
+                outputDiv.innerHTML += '<p>Response: ' + response + '</p>';
+            } catch (e) {
+                outputDiv.innerHTML += '<p style="color:red">Error: ' + e.message + '</p>';
+            }
+        }
+
+        streamResponses();
+    </script>
+</body>
+</html>
