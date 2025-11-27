@@ -1,5 +1,7 @@
 # Rural Diagnostic & Triage Agent
 
+For the live link of the project: https://aura-diagnostics.vercel.app/
+
 ## Project Overview
 This project is a prototype for a **Rural Diagnostic & Triage Agent**, designed to serve communities with limited access to medical professionals. It uses a conversational interface and simulated multimedia analysis to provide safe, conservative triage guidance.
 
